@@ -1,0 +1,3 @@
+.app {
+    @apply flex flex-col wrap-normal flex-wrap place-items-center place-content-center w-dvw h-dvh align-middle m-auto bg-[var(--mainSkyColor)] overflow-hidden;
+}

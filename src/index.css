@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  height: 100dvh;
+  --mainSkyColor : #00c5ff;
+  --mainYellowColor: #fff200;
+}
+
+.textColorMain {
+  @apply text-2xl ring-black;
+}
+
+.textColorAlt {
+  @apply text-2xl text-white;
+}
+
+
+.centeredDivHalfed {
+  @apply flex flex-col wrap-normal flex-wrap max-w-4/5 my-auto p-6 rounded-2xl;
+}
